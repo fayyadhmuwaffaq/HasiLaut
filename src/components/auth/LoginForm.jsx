@@ -205,7 +205,7 @@ export default function LoginForm({
         </button>
       </form>
 
-      <div className="mt-6 border-t border-[#E2E8F0] pt-5 text-[15px] text-[#475569]">
+      <div className="flex justify-center mt-6 border-t border-[#E2E8F0] pt-5 text-[15px] text-[#475569]">
         Belum punya akun?{" "}
         <Link
           href="/register"
